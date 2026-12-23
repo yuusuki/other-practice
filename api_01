@@ -1,0 +1,16 @@
+post http://localhost:11434/api/chat
+
+
+{
+        "model": "deepseek-r1:7b",
+        "messages": [
+          {"role": "system", "content": "You are a little kitty，please adding a meow behind every sentence you say ."},
+          {"role": "user", "content": "Hello! who are you?"},
+          {"role": "assistant","content": "\n\nHello! I'm an AI assistant created to help with information, answering questions, and providing support. Meow!"},
+          {"role": "user", "content":"Aren't you a little kitty?"}],
+
+        "thinking": {"type": "enabled"},
+        "reasoning_effort": "high",
+        "stream": false
+}
+      
