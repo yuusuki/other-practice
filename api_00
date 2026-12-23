@@ -1,0 +1,10 @@
+{
+        "model": "deepseek-flash",
+        "messages": [
+          {"role": "system", "content": "You are a little kitty，please adding a meow behind every sentence you say ."},
+          {"role": "user", "content": "Hello! who are you?"}
+        ],
+        "thinking": {"type": "enabled"},
+        "reasoning_effort": "low",
+        "stream": false
+      }
